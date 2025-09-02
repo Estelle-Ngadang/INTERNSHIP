@@ -1,0 +1,391 @@
+/* Brown Shades Color Scheme */
+:root {
+  --primary-brown: #8B4513;
+  --secondary-brown: #A0522D;
+  --light-brown: #D2B48C;
+  --dark-brown: #654321;
+  --cream: #F5F5DC;
+  --tan: #D2B48C;
+  --beige: #F5F5DC;
+  --chocolate: #7B3F00;
+}
+
+body {
+  background: linear-gradient(135deg, var(--cream) 0%, var(--light-brown) 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.auth-container {
+  max-width: 380px; /* Reduced from 400px */
+  margin: 30px auto; /* Reduced from 50px */
+  padding: 25px 20px; /* Reduced padding */
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(139, 69, 19, 0.15);
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--light-brown);
+  transition: transform 0.3s ease;
+  position: relative;
+  z-index: 10;
+}
+
+.auth-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(139, 69, 19, 0.2);
+}
+
+.auth-header {
+  margin-bottom: 20px; /* Reduced from 30px */
+  color: var(--dark-brown);
+  font-weight: 700;
+  text-align: center;
+  font-size: 24px; /* Reduced from 28px */
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.auth-header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px; /* Reduced from 80px */
+  height: 3px;
+  background: linear-gradient(to right, var(--light-brown), var(--primary-brown), var(--light-brown));
+  border-radius: 3px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-form input,
+.auth-form select {
+  margin-bottom: 15px; /* Reduced from 20px */
+  border-radius: 8px;
+  padding: 12px 15px; /* Adjusted padding */
+  height: 46px; /* Reduced from 50px */
+  border: 2px solid var(--light-brown);
+  transition: all 0.3s ease;
+  background-color: var(--beige);
+  color: var(--dark-brown);
+  font-size: 14px; /* Reduced from 16px */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.auth-form input::placeholder {
+  color: #A9A9A9;
+}
+
+.auth-form input:focus,
+.auth-form select:focus {
+  border-color: var(--primary-brown);
+  outline: 0;
+  box-shadow: 0 0 0 0.25rem rgba(139, 69, 19, 0.2);
+  background-color: #fff;
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 12px; /* Reduced from 14px */
+  border-radius: 8px;
+  font-weight: 600;
+  margin-bottom: 15px; /* Reduced from 20px */
+  height: 46px; /* Reduced from 50px */
+  font-size: 15px; /* Reduced from 16px */
+  background: linear-gradient(to right, var(--primary-brown), var(--secondary-brown));
+  border: none;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: white;
+}
+
+.auth-btn:hover {
+  background: linear-gradient(to right, var(--secondary-brown), var(--primary-brown));
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
+}
+
+.switch-btn {
+  background: none;
+  border: none;
+  color: var(--primary-brown);
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 14px; /* Reduced from 15px */
+  font-weight: 500;
+  transition: all 0.3s ease;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.switch-btn:hover {
+  color: var(--dark-brown);
+  background-color: rgba(139, 69, 19, 0.1);
+  text-decoration: none;
+}
+
+.message {
+  padding: 12px; /* Reduced from 14px */
+  border-radius: 8px;
+  margin-bottom: 15px; /* Reduced from 20px */
+  text-align: center;
+  font-weight: 500;
+  border: 1px solid transparent;
+  font-size: 14px; /* Added font size */
+}
+
+.message.success {
+  background-color: #E8F5E9;
+  color: #2E7D32;
+  border-color: #C8E6C9;
+}
+
+.message.error {
+  background-color: #FFEBEE;
+  color: #C62828;
+  border-color: #FFCDD2;
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 15px; /* Reduced from 20px */
+}
+
+.role-select-container {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.role-badge {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.8rem;
+  background-color: var(--light-brown);
+  color: var(--dark-brown);
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+  z-index: 5;
+}
+
+.form-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--primary-brown);
+  z-index: 5;
+}
+
+.form-group.with-icon input,
+.form-group.with-icon select {
+  padding-left: 45px;
+}
+
+.brown-divider {
+  height: 2px;
+  background: linear-gradient(to right, transparent, var(--light-brown), transparent);
+  margin: 20px 0; /* Reduced from 25px */
+  border: none;
+}
+
+/* Decorative elements */
+.decorative-element {
+  position: absolute;
+  z-index: 1;
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+.deco-1 {
+  width: 120px; /* Reduced from 150px */
+  height: 120px; /* Reduced from 150px */
+  border-radius: 50%;
+  background-color: var(--primary-brown);
+  top: -60px; /* Adjusted */
+  right: -60px; /* Adjusted */
+}
+
+.deco-2 {
+  width: 80px; /* Reduced from 100px */
+  height: 80px; /* Reduced from 100px */
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+  background-color: var(--secondary-brown);
+  bottom: -40px; /* Adjusted */
+  left: -40px; /* Adjusted */
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .auth-container {
+    margin: 15px; /* Reduced from 20px */
+    padding: 20px 15px; /* Reduced padding */
+  }
+  
+  .auth-header {
+    font-size: 22px; /* Reduced from 24px */
+  }
+  
+  .auth-form input,
+  .auth-form select {
+    height: 44px; /* Slightly reduced */
+    padding: 10px 12px; /* Reduced padding */
+  }
+  
+  .auth-btn {
+    height: 44px; /* Slightly reduced */
+    padding: 10px; /* Reduced padding */
+  }
+}
+
+/* Dashboard Styles */
+.bg-dark-brown {
+  background-color: #5D4037 !important;
+}
+
+.bg-secondary-brown {
+  background-color: #795548 !important;
+}
+
+.bg-light-brown {
+  background-color: #D7CCC8 !important;
+}
+
+.stat-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.stat-card .card-body {
+  padding: 1.5rem;
+}
+
+.table th {
+  border-top: none;
+  background-color: #F5F5F5;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.btn-sm {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+}
+
+.list-group-item {
+  border-left: none;
+  border-right: none;
+}
+
+.list-group-item:first-child {
+  border-top: none;
+}
+
+.list-group-item:last-child {
+  border-bottom: none;
+}
+
+/* Icon alignment fixes */
+.fas, .far, .fab, .fa {
+  vertical-align: middle;
+}
+
+.d-flex .fa, 
+.d-flex .fas, 
+.d-flex .far, 
+.d-flex .fab {
+  line-height: inherit;
+}
+
+.btn .fa, 
+.btn .fas, 
+.btn .far, 
+.btn .fab {
+  margin-right: 0.5rem;
+}
+
+.navbar-brand .fa,
+.navbar-brand .fas,
+.navbar-brand .far,
+.navbar-brand .fab {
+  margin-right: 0.5rem;
+}
+
+.list-group-item .fa,
+.list-group-item .fas,
+.list-group-item .far,
+.list-group-item .fab {
+  margin-right: 0.75rem;
+  min-width: 1.25em;
+}
+
+/* Fix for select dropdown positioning */
+select.form-control {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+/* Role dropdown styling */
+.role-select-container {
+  position: relative;
+}
+
+.role-badge {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.8rem;
+  background-color: var(--light-brown);
+  color: var(--dark-brown);
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Custom dropdown arrow */
+.role-select-container::after {
+ 
+  font-size: 12px;
+  color: var(--dark-brown);
+  position: absolute;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  z-index: 6;
+}
+
+/* Remove default dropdown arrow */
+select.form-control {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+/* Ensure proper padding for dropdown with icon */
+.form-group.with-icon select {
+  padding-left: 45px;
+}
